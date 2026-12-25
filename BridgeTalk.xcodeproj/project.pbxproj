@@ -1,0 +1,414 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0FB2AD80B610D8BD07234EA7 /* ConverseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 364FEC4A5F38664CD5458109 /* ConverseViewModel.swift */; };
+		7334B947E6E429DF56DF30FE /* ConverseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C122BBC1B2B7435CDCD630A3 /* ConverseView.swift */; };
+		74623A3152F5B73351A75E5B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB9B64E86AA2FA3D6C0689FF /* Assets.xcassets */; };
+		75D13C2D428B301C456CFA74 /* Phrase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38B52AC128952F1609934EF9 /* Phrase.swift */; };
+		813125CC37C15F845A16D8C0 /* PhrasebookViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7518A25407D5E411104A2EE8 /* PhrasebookViewModel.swift */; };
+		8581703F8F7966124AEBFFBB /* BridgeTalkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE09D6560291774F0093E0F /* BridgeTalkApp.swift */; };
+		870AF69D8D235DA68EDA1C06 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8D6D737B41902514605A8AF /* SpeechService.swift */; };
+		93C5CAF114D9A2898A81FC4E /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8B66812C0666C0C7A769AF /* AppEnvironment.swift */; };
+		9B7D43CE2CCD9EC13AFE7C01 /* LanguagesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4BDACE301232764E7F86BE /* LanguagesViewModel.swift */; };
+		A1EB40B55C966092D14270EA /* LanguagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E610147D9C37A0523E703B /* LanguagesView.swift */; };
+		A99E3ECF601E7FF58D6A939F /* TranslationEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42DBD7E3FF79AAE0BDF47584 /* TranslationEntry.swift */; };
+		B56BECE922028A99B7C0F195 /* LanguageCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFE4E9EAC6E017CBAF210347 /* LanguageCatalog.swift */; };
+		B734FE736661BDA432E3A47C /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A0DAE0A679A311431FEB44 /* RootView.swift */; };
+		C634CB667B962C1FA6D6264E /* PhrasebookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A59E70E8E8FFF0FCBC9E6076 /* PhrasebookView.swift */; };
+		D514DA637F4E6FFFFD5D9836 /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F23970D66D228C0854876C64 /* HistoryStore.swift */; };
+		F7836426E92793EEB807BFFA /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B051C43DBDAFACEE2C4C43C /* AppLanguage.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		364FEC4A5F38664CD5458109 /* ConverseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConverseViewModel.swift; sourceTree = "<group>"; };
+		38B52AC128952F1609934EF9 /* Phrase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Phrase.swift; sourceTree = "<group>"; };
+		3C6FF4C3CDF35E5C71D7666A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		42DBD7E3FF79AAE0BDF47584 /* TranslationEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationEntry.swift; sourceTree = "<group>"; };
+		47A0DAE0A679A311431FEB44 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		4C4BDACE301232764E7F86BE /* LanguagesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguagesViewModel.swift; sourceTree = "<group>"; };
+		51E610147D9C37A0523E703B /* LanguagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguagesView.swift; sourceTree = "<group>"; };
+		7518A25407D5E411104A2EE8 /* PhrasebookViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhrasebookViewModel.swift; sourceTree = "<group>"; };
+		8902A1CCEF00298253A9CD82 /* BridgeTalk.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BridgeTalk.entitlements; sourceTree = "<group>"; };
+		9B051C43DBDAFACEE2C4C43C /* AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLanguage.swift; sourceTree = "<group>"; };
+		A59E70E8E8FFF0FCBC9E6076 /* PhrasebookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhrasebookView.swift; sourceTree = "<group>"; };
+		A8D6D737B41902514605A8AF /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		AB8B66812C0666C0C7A769AF /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		AFE4E9EAC6E017CBAF210347 /* LanguageCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageCatalog.swift; sourceTree = "<group>"; };
+		BB9B64E86AA2FA3D6C0689FF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C122BBC1B2B7435CDCD630A3 /* ConverseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConverseView.swift; sourceTree = "<group>"; };
+		C1460A4407116E293F32B9AF /* BridgeTalk.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BridgeTalk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDE09D6560291774F0093E0F /* BridgeTalkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BridgeTalkApp.swift; sourceTree = "<group>"; };
+		F23970D66D228C0854876C64 /* HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		14AD923DBD9F376B2C9E5B44 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BB9B64E86AA2FA3D6C0689FF /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		27DECD7F5CB5FE22A378C992 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F23970D66D228C0854876C64 /* HistoryStore.swift */,
+				AFE4E9EAC6E017CBAF210347 /* LanguageCatalog.swift */,
+				A8D6D737B41902514605A8AF /* SpeechService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2FC3DD0E8A08AC8DDF53D24D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				364FEC4A5F38664CD5458109 /* ConverseViewModel.swift */,
+				4C4BDACE301232764E7F86BE /* LanguagesViewModel.swift */,
+				7518A25407D5E411104A2EE8 /* PhrasebookViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		598395AD43A2AEF5082368E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1460A4407116E293F32B9AF /* BridgeTalk.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6DCC846180109BE4EC2D84FE = {
+			isa = PBXGroup;
+			children = (
+				80C2FC67F8946ED03E2EE1F6 /* BridgeTalk */,
+				598395AD43A2AEF5082368E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		79B4005C70305ADAADF5992E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C122BBC1B2B7435CDCD630A3 /* ConverseView.swift */,
+				51E610147D9C37A0523E703B /* LanguagesView.swift */,
+				A59E70E8E8FFF0FCBC9E6076 /* PhrasebookView.swift */,
+				47A0DAE0A679A311431FEB44 /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		80C2FC67F8946ED03E2EE1F6 /* BridgeTalk */ = {
+			isa = PBXGroup;
+			children = (
+				8902A1CCEF00298253A9CD82 /* BridgeTalk.entitlements */,
+				3C6FF4C3CDF35E5C71D7666A /* Info.plist */,
+				CE94E0CB2B7EA93D086C5264 /* App */,
+				91917A3A592DC78D5C415FB6 /* Models */,
+				14AD923DBD9F376B2C9E5B44 /* Resources */,
+				27DECD7F5CB5FE22A378C992 /* Services */,
+				2FC3DD0E8A08AC8DDF53D24D /* ViewModels */,
+				79B4005C70305ADAADF5992E /* Views */,
+			);
+			path = BridgeTalk;
+			sourceTree = "<group>";
+		};
+		91917A3A592DC78D5C415FB6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9B051C43DBDAFACEE2C4C43C /* AppLanguage.swift */,
+				38B52AC128952F1609934EF9 /* Phrase.swift */,
+				42DBD7E3FF79AAE0BDF47584 /* TranslationEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CE94E0CB2B7EA93D086C5264 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AB8B66812C0666C0C7A769AF /* AppEnvironment.swift */,
+				EDE09D6560291774F0093E0F /* BridgeTalkApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		968575D539DD4676FA34BCA7 /* BridgeTalk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1AE0C51CDA701EF56661D39F /* Build configuration list for PBXNativeTarget "BridgeTalk" */;
+			buildPhases = (
+				C91C7048A8FA801A4295DB47 /* Sources */,
+				26E79F3D7752F95FEF016187 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BridgeTalk;
+			packageProductDependencies = (
+			);
+			productName = BridgeTalk;
+			productReference = C1460A4407116E293F32B9AF /* BridgeTalk.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A803B12849B96CF8487C3698 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					968575D539DD4676FA34BCA7 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = C3D450A874D2357323B5F551 /* Build configuration list for PBXProject "BridgeTalk" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6DCC846180109BE4EC2D84FE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				968575D539DD4676FA34BCA7 /* BridgeTalk */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		26E79F3D7752F95FEF016187 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74623A3152F5B73351A75E5B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C91C7048A8FA801A4295DB47 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				93C5CAF114D9A2898A81FC4E /* AppEnvironment.swift in Sources */,
+				F7836426E92793EEB807BFFA /* AppLanguage.swift in Sources */,
+				8581703F8F7966124AEBFFBB /* BridgeTalkApp.swift in Sources */,
+				7334B947E6E429DF56DF30FE /* ConverseView.swift in Sources */,
+				0FB2AD80B610D8BD07234EA7 /* ConverseViewModel.swift in Sources */,
+				D514DA637F4E6FFFFD5D9836 /* HistoryStore.swift in Sources */,
+				B56BECE922028A99B7C0F195 /* LanguageCatalog.swift in Sources */,
+				A1EB40B55C966092D14270EA /* LanguagesView.swift in Sources */,
+				9B7D43CE2CCD9EC13AFE7C01 /* LanguagesViewModel.swift in Sources */,
+				75D13C2D428B301C456CFA74 /* Phrase.swift in Sources */,
+				C634CB667B962C1FA6D6264E /* PhrasebookView.swift in Sources */,
+				813125CC37C15F845A16D8C0 /* PhrasebookViewModel.swift in Sources */,
+				B734FE736661BDA432E3A47C /* RootView.swift in Sources */,
+				870AF69D8D235DA68EDA1C06 /* SpeechService.swift in Sources */,
+				A99E3ECF601E7FF58D6A939F /* TranslationEntry.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		32B40D03970F0692D9A2B575 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6667D1A5971F2683D169ADFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A540163867F956A260B9418E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BridgeTalk/BridgeTalk.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = BridgeTalk/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.bridgetalk;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ACB0049BBD7FB520A2B8A27C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BridgeTalk/BridgeTalk.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = BridgeTalk/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.bridgetalk;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1AE0C51CDA701EF56661D39F /* Build configuration list for PBXNativeTarget "BridgeTalk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACB0049BBD7FB520A2B8A27C /* Debug */,
+				A540163867F956A260B9418E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C3D450A874D2357323B5F551 /* Build configuration list for PBXProject "BridgeTalk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				32B40D03970F0692D9A2B575 /* Debug */,
+				6667D1A5971F2683D169ADFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A803B12849B96CF8487C3698 /* Project object */;
+}
